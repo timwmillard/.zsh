@@ -40,6 +40,8 @@ alias emsdk_env="source /usr/local/emsdk/emsdk_env.sh"
 fpath=(~/.stripe $fpath)
 autoload -Uz compinit && compinit -i
 
+alias claude-work='CLAUDE_CONFIG_DIR=~/.claude-work claude'
+
 # AWS cli autocomplete
 complete -C '/usr/local/bin/aws_completer' aws
 
